@@ -1,0 +1,25 @@
+{ // Diese Datei wird von der Erweiterung "C/C++" benötigt und hat keinen Einfluss auf den Build-Prozess
+    "configurations": [
+        {
+            "name": "STM32", // Name der Konfiguration
+            "includePath": [ // Hier werden die Include-Pfade angegeben
+                "${default}",
+                "include",
+                "../drivers/STM32F4xx_HAL_Driver/Inc",
+                "../drivers/CMSIS/Device/ST/STM32F4xx/Include/",
+                "../drivers/CMSIS/Core/Include"
+            ],
+            "defines": [ // Hier werden die Compiler-Makros angegeben
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "STM32F429xx" // Dieses "Define" wird für IntelliSense benötigt, damit die Header-Dateien des STM32F429ZITx korrekt dekodiert werden
+            ],
+            "cStandard": "c11",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "linux-gcc-arm",
+            "configurationProvider": "ms-vscode.cmake-tools"
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,23 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+    "type": "cortex-debug", // Die Extension "Cortex-Debug" stellt den Typen zur Verfügung
+    "request": "launch",  // "Launch" startet den Debugger
+    "preLaunchTask": "Build", // Vor dem Starten wird die Task "Build" ausgeführt
+    "name": "Debug J-Link", // Name der Konfiguration
+    "cwd": "${workspaceRoot}",  // Arbeitsverzeichnis
+    "executable": "${workspaceRoot}/build/debug/build/Debouncing.elf", // Ausführbare Datei (elf-Datei vom Compiler)
+    "servertype": "jlink", // J-Link als Debugger
+    "device": "STM32F429ZITx", // Das STM32F429ZITx ist das Zielgerät
+    "interface": "jtag",  // JTAG als Schnittstelle
+    "serialNumber": "", // Falls mehrere J-Link-Adapter angeschlossen sind, kann hier die Seriennummer des zu verwendenden Adapters angegeben werden
+    "jlinkscript":"",
+    "runToEntryPoint": "main", // Der Debugger springt zum Eintrittspunkt "main"
+    "svdFile": "${workspaceRoot}/../drivers/STM32F429.svd" // Die SVD-Datei des Zielgerätes, um die Register zu dekodieren
+    }
+    ]
+  }
